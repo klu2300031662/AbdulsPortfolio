@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title -->
+    <title>Shaik Abdul Karim Azad | Full Stack Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="profile.jpg" />
+
+    <!-- SEO -->
+    <meta name="description" content="Portfolio of Abdul Karim — BTech CSE student at KL University, Vijayawada. Full Stack Developer specializing in React, Spring Boot, and scalable web applications. Open for internships and full-time roles." />
+    <meta name="author" content="Abdul Karim" />
+    <meta name="keywords" content="Abdul Karim, Full Stack Developer, React Developer, Spring Boot, Java, JavaScript, KL University, Vijayawada, CodePulse, Web Developer, Portfolio" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Abdul Karim | Full Stack Developer & Software Engineer" />
+    <meta property="og:description" content="Portfolio of Abdul Karim — BTech CSE student at KL University, Vijayawada. Full Stack Developer specializing in React, Spring Boot, and scalable web applications." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="profile.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abdul Karim | Full Stack Developer" />
+    <meta name="twitter:description" content="BTech CSE student at KL University. Full Stack Developer specializing in React, Spring Boot, and scalable web applications." />
+
+    <!-- Geo -->
+    <meta name="geo.region" content="IN-AP" />
+    <meta name="geo.placename" content="Vijayawada" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AK<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i data-lucide="sun" class="theme-icon sun-icon"></i>
+                    <i data-lucide="moon" class="theme-icon moon-icon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-bg-effects">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Abdul Karim Azad</span>
+                </h1>
+                <p class="hero-subtitle">Full Stack Developer & Software Engineer</p>
+                <p class="hero-description">
+                    Computer Science undergraduate at KL University with strong problem-solving skills.
+                    Passionate about scalable systems, real-time analytics, and building impactful software.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <i data-lucide="folder-open"></i>
+                        View Projects
+                    </a>
+                    <a href="https://drive.google.com/file/d/1Rk4AOjPBCjwFgkmXMWFJZgI5FkA5tJVh/view" target="_blank" class="btn btn-secondary">
+                        <i data-lucide="file-text"></i>
+                        View Resume
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/klu2300031662" target="_blank" class="social-link" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/abdul-karim-bb940434a/" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="tel:+919346355690" class="social-link" aria-label="Phone">
+                        <i data-lucide="phone"></i>
+                    </a>
+                    <a href="mailto:2300031662cseh@gmail.com" class="social-link" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-glow"></div>
+                <div class="image-card">
+                    <img src="profile.jpg" alt="Shaik Abdul Karim Azad — Full Stack Developer" />
+                </div>
+                <div class="floating-card card-1">
+                    <i data-lucide="code-2"></i>
+                    <span>Full Stack</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i data-lucide="database"></i>
+                    <span>Backend</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i data-lucide="layout"></i>
+                    <span>Frontend</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text-card glass-card">
+                    <p>
+                        I'm <strong>Shaik Abdul Karim Azad</strong>, a Computer Science undergraduate
+                        at <strong>KL University, Vijayawada</strong>. Experienced in developing data-driven
+                        applications and optimizing system performance.
+                    </p>
+                    <p>
+                        With strong proficiency in <strong>Spring Boot, React, Java, and REST APIs</strong>,
+                        I focus on building secure, scalable web applications. Solved <strong>300+ coding problems</strong>
+                        across LeetCode and CodeChef platforms.
+                    </p>
+                    <p>
+                        Currently building <strong>CodePulse</strong> — a full-stack coding tracker with
+                        complexity analysis, real-time dashboards, and multi-platform profile integration.
+                    </p>
+                </div>
+                <div class="about-info-cards">
+                    <div class="info-card glass-card">
+                        <div class="info-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Vijayawada, Andhra Pradesh</span>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <span class="info-label">Email</span>
+                            <span class="info-value">2300031662cseh@gmail.com</span>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div>
+                            <span class="info-label">Education</span>
+                            <span class="info-value">BTech CSE — KL University</span>
+                        </div>
+                    </div>
+                    <div class="info-card glass-card">
+                        <div class="info-icon">
+                            <i data-lucide="briefcase"></i>
+                        </div>
+                        <div>
+                            <span class="info-label">Status</span>
+                            <span class="info-value">Open for Internships & FTE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: CodePulse -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i data-lucide="activity"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://code-pulse-iota.vercel.app" target="_blank" class="project-link" aria-label="Live Demo" title="Live Demo">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="https://github.com/klu2300031662/CodePulse" target="_blank" class="project-link" aria-label="GitHub">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">CodePulse — Coding Tracker + Complexity Analyzer</h3>
+                    <p class="project-desc">
+                        Engineered a full-stack platform to track coding activity across LeetCode and CodeChef.
+                        Built an online time and space complexity analyzer to evaluate code efficiency.
+                        Integrated APIs for real-time contest data and interactive performance dashboards.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: Number Guessing Game -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i data-lucide="gamepad-2"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/klu2300031662" target="_blank" class="project-link" aria-label="GitHub">
+                                <i data-lucide="github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Number Guessing Game — Spring Boot Web App</h3>
+                    <p class="project-desc">
+                        Developed a Spring Boot web application with RESTful endpoints for game state management.
+                        Implemented random number generation with attempts counter, real-time scoring, and an
+                        intelligent hint system. Built multiple difficulty modes (Easy, Medium, Hard).
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">REST API</span>
+                        <span class="tech-tag">Thymeleaf</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-categories">
+                <!-- Programming Languages -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="layout"></i>
+                        </div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Material UI</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="server"></i>
+                        </div>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">JWT Auth</span>
+                        <span class="skill-tag">Microservices</span>
+                    </div>
+                </div>
+
+                <!-- Database & DevOps -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <h3>Database & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub Actions</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Render</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Practices -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="wrench"></i>
+                        </div>
+                        <h3>Tools & Practices</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">IntelliJ IDEA</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">Agile/Scrum</span>
+                        <span class="skill-tag">CI/CD</span>
+                    </div>
+                </div>
+
+                <!-- DSA -->
+                <div class="skill-category glass-card">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i data-lucide="brain"></i>
+                        </div>
+                        <h3>DSA & Problem Solving</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">LeetCode</span>
+                        <span class="skill-tag">CodeChef</span>
+                        <span class="skill-tag">GeeksForGeeks</span>
+                        <span class="skill-tag">Competitive Programming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2023 — 2027 (Expected)</div>
+                        <h3 class="timeline-title">BTech in Computer Science & Engineering — 86%</h3>
+                        <p class="timeline-place">KL University, Vijayawada, Andhra Pradesh</p>
+                        <p class="timeline-desc">
+                            Specializing in Full Stack Development, Data Structures & Algorithms,
+                            and Software Engineering. Solved 300+ problems on LeetCode & CodeChef.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i data-lucide="school"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2021 — 2023</div>
+                        <h3 class="timeline-title">Intermediate (Physics, Chemistry & Mathematics) — 91%</h3>
+                        <p class="timeline-place">Sri Chaitanya College</p>
+                        <p class="timeline-desc">
+                            Completed intermediate education with distinction in PCM.
+                            Developed a strong foundation in analytical thinking and problem solving.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2020 — 2021</div>
+                        <h3 class="timeline-title">Secondary Education (Class X)</h3>
+                        <p class="timeline-place">Andhra Pradesh Board</p>
+                        <p class="timeline-desc">
+                            Completed secondary education with distinction. Developed early interest in
+                            technology and computer science through self-directed learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper glass-card">
+                    <h3>Send a Message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i data-lucide="send"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:2300031662cseh@gmail.com">2300031662cseh@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i data-lucide="linkedin"></i>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/abdul-karim-bb940434a/" target="_blank">Abdul Karim</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i data-lucide="github"></i>
+                        </div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/klu2300031662" target="_blank">klu2300031662</a>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <span>Vijayawada, Andhra Pradesh, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Abdul Karim Azad<span class="logo-bracket"> /&gt;</span>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/klu2300031662" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="https://www.linkedin.com/in/abdul-karim-bb940434a/" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="mailto:2300031662cseh@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Abdul Karim. Built with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
